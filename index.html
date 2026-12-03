@@ -5,6 +5,12 @@
     <meta name='viewport' content='width=device-width,initial-scale=1'>
     <meta name='format-detection' content='telephone=no'>
     <meta name='description' content="📚 A place where you're not limited to consuming only as much culture as you can afford.">
+    <meta property='og:type' content='website'>
+    <meta property='og:url' content='https://freepubliclibrary.org/'>
+    <meta property='og:title' content='The Free Public Library'>
+    <meta property='og:description' content="A place where you're not limited to consuming only as much culture as you can afford.">
+    <meta name='twitter:card' content='summary'>
+    <link rel='icon' href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
     <title>The Free Public Library</title>
     <style>
       html, body {
@@ -22,35 +28,35 @@
         margin: 0;
         padding: 10px 25px;
       }
-      header {
-        background-color: #ccffcc;
-        display: block;
+      .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
         overflow: hidden;
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
       }
-      section {
-        display: block;
+      .compare {
+        display: grid;
+        grid-template-columns: 1fr;
       }
       .local h2, .digital h2 {
         text-align: center;
       }
-      .local, .digital {
-        display: block;
-        width: 50%;
-      }
       .local {
-        float: left;
+        background-color: #ccffcc;
       }
       .digital {
         background-color: #ffcccc;
-        float: right;
-      }
-      .why, .legalizesharing {
-        clear: both;
       }
       .why {
         background-color: #ffffcc;
       }
       @media (min-width: 600px) {
+        .compare {
+          grid-template-columns: 1fr 1fr;
+        }
         .local, .digital {
           font-size: 150%;
         }
@@ -59,9 +65,9 @@
   </head>
   <body>
     <main>
-      <header>
-        <h1 hidden role='banner'>The Free Public Library</h1>
+      <h1 class='visually-hidden'>The Free Public Library</h1>
 
+      <div class='compare'>
         <section class='local'>
           <h2>Your local library</h2>
 
@@ -77,7 +83,7 @@
 
           <p>The Internet is a place where you're limited to consuming only as much culture as you can afford.</p>
         </section>
-      </header>
+      </div>
 
       <section class='why'>
         <h2>Copyright law is broken</h2>
@@ -90,7 +96,7 @@
 
         <p>But because file sharing is illegal, the world's biggest and best free public digital libraries are tucked away in dark corners of the Internet, filled with shady advertising and a vague sense of shamefulness.</p>
 
-        <p>Meanwhile, the website actually named <a href='http://publiclibrary.org'>publiclibrary.org</a> merely represents some random local library in Kentucky. No shady advertising, but just as shameful. A site named something like "publiclibrary.org" should serve a global constituency, not just some random county in Kentucky.</p>
+        <p>Meanwhile, the website actually named <a href='https://www.publiclibrary.org'>publiclibrary.org</a> merely represents some random local library in Kentucky. No shady advertising, but just as shameful. A site named something like "publiclibrary.org" should serve a global constituency, not just some random county in Kentucky.</p>
       </section>
 
       <section class='legalizesharing'>
@@ -100,14 +106,14 @@
 
         <p>Commercial copyright infringement should remain illegal. Nobody should have the right to profit from your work but you.</p>
 
-        <p>But if we legalize noncommercial file sharing, this website <a href='http://publiclibrary.org'>or one like it</a> could easily become the most comprehensive free public library in the world.</p>
+        <p>But if we legalize noncommercial file sharing, this website <a href='https://www.publiclibrary.org'>or one like it</a> could easily become the most comprehensive free public library in the world.</p>
 
         <p>It could be a place with books to read, music to listen to, and movies to watch. All for free.</p>
 
         <p>A place where you're not limited to consuming only as much culture as you can afford.</p>
 
         <aside>
-          <p><small><p><a href='https://github.com/kethinov/freepubliclibrary.org'>See this website's source code on GitHub</a>.</p></small></p>
+          <p><small><a href='https://github.com/kethinov/freepubliclibrary.org'>See this website's source code on GitHub</a>.</small></p>
         </aside>
         <!--
           todo: call to action
